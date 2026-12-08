@@ -1,0 +1,206 @@
+==================================================
+BASE DE CONNAISSANCES - EMSI AI ASSISTANT
+==================================================
+Dernière vérification : 6 décembre 2026
+Site officiel : https://emsi.ma/
+
+1. PRESENTATION DE L'EMSI
+--------------------------------------------------
+
+L'EMSI signifie École Marocaine des Sciences
+de l'Ingénieur.
+
+C'est un établissement privé d'enseignement
+supérieur spécialisé dans la formation
+des ingénieurs au Maroc.
+
+L'EMSI est reconnue par l'État marocain.
+Elle appartient au réseau international
+Honoris United Universities.
+
+L'école propose des formations scientifiques,
+techniques et professionnelles permettant
+aux étudiants de développer leurs compétences
+en ingénierie, en innovation et en management.
+
+
+2. ORGANISATION DES ETUDES
+--------------------------------------------------
+
+Le parcours classique de formation d'ingénieur
+est organisé sur cinq années après le baccalauréat.
+
+Les deux premières années correspondent
+aux années préparatoires intégrées.
+
+Les trois années suivantes correspondent
+au cycle ingénieur.
+
+Les années préparatoires permettent d'acquérir
+des connaissances fondamentales en mathématiques,
+informatique, sciences, langues et gestion.
+
+La formation comprend des cours théoriques,
+des travaux pratiques, des projets et des stages.
+
+
+3. LES FILIERES DE FORMATION
+--------------------------------------------------
+
+Les formations présentées par l'EMSI comprennent :
+
+- Ingénierie Informatique et Réseaux.
+- Génie Électrique et Systèmes Intelligents.
+- Ingénierie des Automatismes et Informatique
+  Industrielle.
+- Génie Civil, Bâtiments et Travaux Publics.
+- Génie Industriel.
+- Génie Financier.
+
+La disponibilité des filières peut varier
+selon le campus et l'année universitaire.
+
+
+4. INGENIERIE INFORMATIQUE ET RESEAUX
+--------------------------------------------------
+
+Cette filière prépare les étudiants aux métiers
+du développement informatique, des systèmes
+d'information, des réseaux et des technologies
+numériques.
+
+Les domaines étudiés peuvent comprendre :
+
+- Algorithmique et programmation.
+- Développement Web et mobile.
+- Bases de données.
+- Génie logiciel.
+- Systèmes d'information.
+- Intelligence artificielle.
+- Cybersécurité.
+- Cloud computing.
+- Administration des réseaux.
+- Gestion des projets informatiques.
+
+Les spécialisations comprennent notamment
+MIAGE et Systèmes et Réseaux.
+
+
+5. OPTION MIAGE
+--------------------------------------------------
+
+MIAGE signifie Méthodes Informatiques Appliquées
+à la Gestion des Entreprises.
+
+Cette spécialisation associe l'informatique,
+la gestion et les systèmes d'information.
+
+Elle permet de développer des compétences
+en conception logicielle, développement,
+analyse des besoins métiers et digitalisation.
+
+Exemples de débouchés professionnels :
+
+- Ingénieur logiciel.
+- Développeur Full Stack.
+- Consultant ERP.
+- Consultant SAP.
+- Business Analyst.
+- Chef de projet informatique.
+- Consultant en systèmes d'information.
+- Ingénieur Data.
+
+Ces métiers sont des exemples de débouchés,
+et non des emplois garantis.
+
+
+6. OPTION SYSTEMES ET RESEAUX
+--------------------------------------------------
+
+Cette spécialisation concerne les infrastructures
+informatiques et les systèmes de communication.
+
+Les domaines associés comprennent :
+
+- Administration des systèmes.
+- Administration des réseaux.
+- Sécurité informatique.
+- Infrastructure Cloud.
+- Virtualisation.
+- Architecture des systèmes informatiques.
+
+Exemples de débouchés :
+
+- Ingénieur systèmes et réseaux.
+- Ingénieur Cloud.
+- Administrateur systèmes.
+- Consultant en cybersécurité.
+- Ingénieur infrastructure.
+- Ingénieur DevOps.
+
+
+7. GENIE ELECTRIQUE ET SYSTEMES INTELLIGENTS
+--------------------------------------------------
+
+Cette filière porte sur les technologies
+électriques, l'automatisation et les systèmes
+intelligents.
+
+Les domaines professionnels associés comprennent
+l'énergie, les systèmes embarqués, les équipements
+électriques et l'automatisation.
+
+
+8. GENIE INDUSTRIEL
+--------------------------------------------------
+
+Le génie industriel concerne l'amélioration
+des processus industriels et organisationnels.
+
+Les domaines associés comprennent :
+
+- Gestion de la production.
+- Management de la qualité.
+- Logistique.
+- Supply Chain.
+- Optimisation des processus.
+- Maintenance industrielle.
+
+Exemples de métiers :
+
+- Ingénieur production.
+- Ingénieur qualité.
+- Ingénieur méthodes.
+- Ingénieur logistique.
+
+
+9. GENIE CIVIL
+--------------------------------------------------
+
+Le génie civil concerne la conception,
+la réalisation et la gestion des infrastructures
+et des ouvrages de construction.
+
+Les domaines associés comprennent :
+
+- Construction de bâtiments.
+- Travaux publics.
+- Structures.
+- Gestion des chantiers.
+- Études techniques.
+
+
+10. GENIE FINANCIER
+--------------------------------------------------
+
+Le génie financier associe les méthodes
+quantitatives, la finance, la gestion des risques
+et les technologies de l'information.
+
+Exemples de domaines professionnels :
+
+- Analyse financière.
+- Gestion des risques.
+- Finance d'entreprise.
+- Technologies financières.
+- Analyse de données financières.

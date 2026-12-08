@@ -1,0 +1,8 @@
+Voici les faits visibles, chiffres, unités et relations utiles extraits de la page 13 de la brochure :
+
+*   **Nombre de filières principales :** 4
+*   **Les filières sont :**
+    *   Automatisme & Systèmes Embarqués
+    *   Énergie, Électronique & Biomédical
+    *   Supervision, Qualité & Maintenance
+    *   Automatisation par l'Automatisation (pour les passionnés)

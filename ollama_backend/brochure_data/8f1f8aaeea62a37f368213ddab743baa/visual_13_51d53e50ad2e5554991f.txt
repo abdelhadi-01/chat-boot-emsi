@@ -1,0 +1,8 @@
+Voici les six filières listées sur la page 13 de la brochure :
+
+1.  Automatique, régulation, supervision
+2.  Informatique embarquée et industrielle
+3.  Conception électrique, sécurité, instrumentation
+4.  Robotique, IA, énergies renouvelables
+5.  Maintenance, qualité, production
+6.  IA (logiciels : TIA Portal, LabVIEW, Simulink, SolidWorks, Unity, P/V/Syst, etc.)

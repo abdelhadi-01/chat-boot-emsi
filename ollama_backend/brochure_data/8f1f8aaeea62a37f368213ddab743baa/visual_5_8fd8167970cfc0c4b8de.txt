@@ -1,0 +1,3 @@
+*   **Nombre de campus:** 19
+*   **Nombre de centres de carrières:** 6
+*   **Nombre d'élèves ingénieurs en formation:** 100 000

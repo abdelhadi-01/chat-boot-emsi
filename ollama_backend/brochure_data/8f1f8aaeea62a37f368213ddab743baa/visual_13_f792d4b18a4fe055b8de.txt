@@ -1,0 +1,8 @@
+Voici les faits visibles, chiffres, unités et relations utiles concernant le nombre de filières principales présentées :
+
+*   **Nombre de filières principales :** 4
+*   **Les filières principales sont :**
+    *   Automatisme & Systèmes Embarqués
+    *   Énergie, Électronique & Biomédical
+    *   Supervision, Qualité & Maintenance
+    *   Automatisation par l'Automatisation (IA?)

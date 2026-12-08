@@ -1,0 +1,51 @@
+INTRODUCTION À FASTAPI, OLLAMA ET AUX API REST
+
+1. PRÉSENTATION DE FASTAPI
+
+FastAPI est un framework Python permettant de développer des API Web. Il est notamment utilisé pour construire des services Backend accessibles depuis des applications mobiles et Web.
+
+FastAPI permet de créer des endpoints HTTP et de traiter les requêtes envoyées par les applications clientes.
+
+2. LES API REST
+
+Une API REST permet à un client de communiquer avec un serveur en utilisant le protocole HTTP.
+
+Les méthodes HTTP les plus courantes sont GET, POST, PUT et DELETE.
+
+La méthode GET permet de récupérer des données. La méthode POST permet notamment d'envoyer des informations au serveur pour effectuer un traitement.
+
+Les informations sont fréquemment échangées au format JSON.
+
+3. UTILISATION D'OLLAMA
+
+Ollama permet d'exécuter localement des modèles de langage comme Llama, Gemma ou Qwen.
+
+Dans notre projet, nous utilisons le modèle llama3.2 pour générer les réponses du chatbot.
+
+Ollama expose une API REST accessible par défaut sur le port 11434.
+
+4. ARCHITECTURE DU CHATBOT
+
+Notre chatbot repose sur trois composants principaux :
+
+Flutter : interface utilisateur permettant de saisir les questions et d'afficher les réponses.
+
+FastAPI : serveur Backend Python recevant les requêtes HTTP de Flutter.
+
+Ollama : système exécutant le modèle LLM chargé de générer les réponses.
+
+Le fonctionnement est le suivant :
+
+Flutter envoie une question à FastAPI. FastAPI transmet cette question à Ollama. Ollama génère une réponse. FastAPI retourne cette réponse à Flutter au format JSON.
+
+5. INTÉGRATION DU RAG
+
+Le Retrieval-Augmented Generation permet d'enrichir les réponses d'un LLM à partir de documents externes.
+
+Dans notre application, ChromaDB permet de stocker les passages documentaires et leurs embeddings.
+
+Lorsqu'un utilisateur pose une question, le Backend recherche les passages pertinents dans ChromaDB et les transmet à Ollama.
+
+Le LLM génère ensuite une réponse en utilisant le contexte documentaire fourni.
+
+Cette approche permet de développer un chatbot documentaire capable de répondre aux questions concernant le contenu des fichiers indexés.
