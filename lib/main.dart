@@ -25,8 +25,8 @@ Future<void> main() async {
 
   // Initialisation Supabase
   await sb.Supabase.initialize(
-    url: 'https://qsxoxttrvzcoxkexnylv.supabase.co',
-    publishableKey: 'sb_publishable_4CBV_Y2gYlsVnqQnXTHuSQ_0rEpjUOB',
+    url: 'your url',
+    publishableKey: 'your key',
   );
 
   runApp(const MyApp());
